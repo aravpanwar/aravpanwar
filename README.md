@@ -1,1 +1,1 @@
-contact: [namaste@aravpanwar.com](mailto:namaste@aravpanwar.com)\
+contact: [namaste@aravpanwar.com](mailto:namaste@aravpanwar.com)
